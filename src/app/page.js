@@ -188,7 +188,7 @@ export default function Home() {
       color: "bg-indigo-50 text-indigo-700",
       description:
         "যুক্তরাজ্য, ইউরোপ, ইউএসএ ও কানাডার শীর্ষ বিশ্ববিদ্যালয়সমূহে ভর্তির আবেদন, স্কলারশিপ ও ভিসা প্রসেসিং।",
-      consultant: "কনসালট্যান্ট: রাহাত (+880 1627-462766)",
+      consultant: "কনসালট্যান্ট",
       link: "#appointment-form",
     },
     {

@@ -1,3 +1,5 @@
+import { API_BASE } from '../hooks/useApi';
+
 export default async function sitemap() {
   const siteUrl = 'https://www.mcesbd.com';
 
@@ -33,8 +35,8 @@ export default async function sitemap() {
 
   try {
     const [blogsRes, packagesRes] = await Promise.all([
-      fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://mces-project-backend.vercel.app/api'}/blogs`).catch(() => null),
-      fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://mces-project-backend.vercel.app/api'}/packages`).catch(() => null),
+      fetch(`${API_BASE}/blogs`).catch(() => null),
+      fetch(`${API_BASE}/packages`).catch(() => null),
     ]);
 
     if (blogsRes?.ok) {
